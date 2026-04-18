@@ -1,18 +1,20 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-slate-800: #1e293b;
-  --color-slate-700: #334155;
-  --color-slate-600: #475569;
-  --color-slate-500: #64748b;
-  --color-slate-400: #94a3b8;
-  --color-slate-300: #cbd5e1;
-  --color-slate-200: #e2e8f0;
-  --color-slate-100: #f1f5f9;
-  --color-slate-50: #f8fafc;
-  --color-accent: #d97706;
-  --color-accent-light: #f59e0b;
-  --color-accent-dark: #b45309;
+  --color-slate-950: #0c2219;
+  --color-slate-900: #102b21;
+  --color-slate-800: #14332a;
+  --color-slate-700: #1a4a3a;
+  --color-slate-600: #23604d;
+  --color-slate-500: #3a7d65;
+  --color-slate-400: #6a9f8a;
+  --color-slate-300: #a3c4b5;
+  --color-slate-200: #d1e3da;
+  --color-slate-100: #e8f1ec;
+  --color-slate-50: #f3f8f5;
+  --color-accent: #c9a84c;
+  --color-accent-light: #ddc06a;
+  --color-accent-dark: #a8893a;
   --color-white: #ffffff;
   --color-black: #000000;
   --font-sans: var(--font-inter, "Inter"), system-ui, -apple-system, sans-serif;
@@ -24,14 +26,14 @@ html {
 
 body {
   background: #ffffff;
-  color: #1e293b;
+  color: #14332a;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 ::selection {
-  background: #d97706;
+  background: #c9a84c;
   color: white;
 }
 
@@ -47,7 +49,7 @@ body {
   transform: translateX(-50%);
   width: 60px;
   height: 3px;
-  background: #d97706;
+  background: #c9a84c;
   border-radius: 2px;
 }
 
@@ -55,5 +57,5 @@ body {
 input:focus,
 select:focus,
 textarea:focus {
-  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.15);
+  box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.15);
 }
