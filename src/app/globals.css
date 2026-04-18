@@ -5,13 +5,13 @@
   --color-slate-900: #102b21;
   --color-slate-800: #14332a;
   --color-slate-700: #1a4a3a;
-  --color-slate-600: #23604d;
-  --color-slate-500: #3a7d65;
-  --color-slate-400: #6a9f8a;
-  --color-slate-300: #a3c4b5;
-  --color-slate-200: #d1e3da;
-  --color-slate-100: #e8f1ec;
-  --color-slate-50: #f3f8f5;
+  --color-slate-600: #3d5a50;
+  --color-slate-500: #5f7a70;
+  --color-slate-400: #8a9e96;
+  --color-slate-300: #c2ccc8;
+  --color-slate-200: #dfe4e1;
+  --color-slate-100: #eff1f0;
+  --color-slate-50: #f7f8f7;
   --color-accent: #c9a84c;
   --color-accent-light: #ddc06a;
   --color-accent-dark: #a8893a;
@@ -26,7 +26,7 @@ html {
 
 body {
   background: #ffffff;
-  color: #14332a;
+  color: #1e2a25;
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
