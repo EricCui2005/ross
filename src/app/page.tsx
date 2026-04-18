@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import Button from "@/components/Button";
 import AnimatedSection from "@/components/AnimatedSection";
 import SectionHeading from "@/components/SectionHeading";
+import ReviewsCarousel from "@/components/ReviewsCarousel";
 
 const services = [
   {
@@ -202,6 +203,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Reviews Carousel */}
+      <ReviewsCarousel />
 
       {/* CTA Section */}
       <section className="relative py-20 lg:py-28">
